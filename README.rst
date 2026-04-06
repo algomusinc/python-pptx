@@ -16,7 +16,9 @@ More information is available in the `python-pptx documentation`_.
 
 Browse `examples with screenshots`_ to get a quick idea what you can do with
 python-pptx.
-
+dummy keys to test
+KEY=AKIAIOSFODNN7EXAMPLE
+KEY=Eby8vdM02xNOcqFeqCnf2h0G1EXAMPLEKEY1234567890abcdef==
 .. _`python-pptx documentation`:
    https://python-pptx.readthedocs.org/en/latest/
 
